@@ -33,7 +33,7 @@ AI running coach that ranks the best 7-day running windows from weather data. A 
 ### [Hospital DW Analytics](https://github.com/Rayen-nasser/hospital-dw-analytics)
 Hospital data warehouse and analytics platform: ETL over hospital/diabetes data, warehouse loading design, Power BI dashboards, and a 30-day readmission-risk classifier served via FastAPI. GitHub Actions CI/CD with unit tests.
 
-### [NetGuard-BD](https://github.com/Rayen-nasser/NetGuard-BD)
+### [NetGuard-BD](https://github.com/Rayen-nasser/NetGuard-BD) — [Live demo](https://netguard-bd-nnjkr3hmocdk34ivtwdyu7.streamlit.app/)
 Big Data platform for network traffic analysis and intrusion detection: Apache Spark / PySpark pipeline over CIC-IDS2017 network-flow data (cleaning to Parquet, Spark SQL analytics), binary traffic classifiers trained with Spark MLlib (Logistic Regression vs Random Forest), and a Streamlit dashboard with live model testing on uploaded traffic.
 
 ### [AI Learning Hub](https://github.com/Rayen-nasser/ai-learning-hub)
