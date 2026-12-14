@@ -39,7 +39,7 @@ Big Data platform for network traffic analysis and intrusion detection: Apache S
 ### [AI Learning Hub](https://github.com/Rayen-nasser/ai-learning-hub)
 Bilingual (EN/FR) learning platform — React + Node/Express + MongoDB with role-based access — powered by n8n AI workflows: a course recommender, a per-lesson AI Study Buddy, and NLP summarization.
 
-### [Lung Cancer Data Mining](https://github.com/Rayen-nasser/Lung_Cancer_DataMining)
+### [Lung Cancer Data Mining](https://github.com/Rayen-nasser/Lung_Cancer_DataMining) — [Live demo](https://lungcancerdatamining-2ubf5tlxfpwdumtshknk6x.streamlit.app/)
 Exploratory data-mining study (Streamlit app + notebook): PCA keeping 93% of variance with 12 components, K-Means vs hierarchical clustering compared with silhouette scores and ARI, with documented data-quality caveats.
 
 ### [Game Manager](https://github.com/Rayen-nasser/game_manager)
